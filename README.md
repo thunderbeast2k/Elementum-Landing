@@ -63,9 +63,4 @@ Open `http://localhost:5173`
 npm run build
 ```
 
-## 🌐 Deploy to Vercel
 
-1. Push to GitHub
-2. Import repo in Vercel
-3. Framework: **Vite** — auto-detected
-4. Click Deploy
